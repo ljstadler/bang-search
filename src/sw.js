@@ -1,4 +1,4 @@
-const VERSION = "1797834962702";
+const VERSION = "1798443227022";
 
 const CACHE_NAME = `bang-search-${VERSION}`;
 
